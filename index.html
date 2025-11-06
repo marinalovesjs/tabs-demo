@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Табы — демо</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Табы на чистом JavaScript</h1>
+
+    <div class="tabs" id="productTabs">
+      <div class="tabs__buttons" role="tablist" aria-label="Секции">
+        <button class="tab-btn active" data-tab="1" role="tab" aria-selected="true" aria-controls="tab-1" id="tab-btn-1">Описание</button>
+        <button class="tab-btn" data-tab="2" role="tab" aria-selected="false" aria-controls="tab-2" id="tab-btn-2">Характеристики</button>
+        <button class="tab-btn" data-tab="3" role="tab" aria-selected="false" aria-controls="tab-3" id="tab-btn-3">Отзывы</button>
+      </div>
+
+      <div class="tabs__content">
+        <section class="tab-content active" data-tab="1" role="tabpanel" id="tab-1" aria-labelledby="tab-btn-1">
+          <p>Это раздел с описанием товара. Здесь можно рассказать о преимуществах и особенностях.</p>
+        </section>
+        <section class="tab-content" data-tab="2" role="tabpanel" id="tab-2" aria-labelledby="tab-btn-2">
+          <ul>
+            <li>Размеры: 200×100×50 мм</li>
+            <li>Материал: алюминий</li>
+            <li>Вес: 350 г</li>
+          </ul>
+        </section>
+        <section class="tab-content" data-tab="3" role="tabpanel" id="tab-3" aria-labelledby="tab-btn-3">
+          <p>⭐️⭐️⭐️⭐️☆ — «Отличная штука, берите два!»</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

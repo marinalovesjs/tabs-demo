@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, Arial, sans-serif; background: #0e0f12; color: #eaeaea; }
+.container { max-width: 720px; margin: 40px auto; padding: 0 16px; }
+
+h1 { font-size: 28px; margin: 0 0 20px; line-height: 1.2; }
+
+.tabs {
+  background: #12141a;
+  border: 1px solid #2a2f3a;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+.tabs__buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #0f1117;
+  border-bottom: 1px solid #2a2f3a;
+}
+
+.tab-btn {
+  appearance: none;
+  background: transparent;
+  color: #9aa4b2;
+  border: none;
+  padding: 14px 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .1s ease, color .2s ease, background .2s ease;
+}
+.tab-btn:hover { color: #cfd6df; }
+.tab-btn.active {
+  color: #0b1221;
+  background: #68a0ff;
+}
+
+.tab-content {
+  display: none;
+  padding: 20px;
+  line-height: 1.6;
+}
+.tab-content.active { display: block; }
+
+/* Небольшая анимация появления */
+.tab-content.active {
+  animation: fadeIn .25s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Адаптив */
+@media (max-width: 560px) {
+  .tabs__buttons { grid-template-columns: 1fr; }
+}
